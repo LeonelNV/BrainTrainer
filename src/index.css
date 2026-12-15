@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens are intentionally minimal until Phase 1 (design exploration)
+ * picks a visual direction. They will be defined here with @theme.
+ */
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-sky-500;
+  }
+}
