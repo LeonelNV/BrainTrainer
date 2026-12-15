@@ -26,7 +26,7 @@ Everything runs in the browser, with no backend.
 | Routing        | React Router                                                |
 | Styling        | Tailwind CSS v4                                             |
 | Tests          | Vitest, Testing Library                                     |
-| Code quality   | ESLint (typescript-eslint, type-checked rules), Prettier    |
+| Code quality   | ESLint (type-checked + jsx-a11y rules), Prettier            |
 | CI             | GitHub Actions                                              |
 | Coming later   | Zustand, Dexie, CodeMirror 6, Pyodide, sql.js, esbuild-wasm |
 | PWA and deploy | vite-plugin-pwa, AWS S3 + CloudFront                        |

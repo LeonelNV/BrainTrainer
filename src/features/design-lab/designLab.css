@@ -1,0 +1,300 @@
+/*
+ * Design lab themes. Each option defines the same set of CSS variables for light
+ * and dark; components read them with Tailwind's `bg-(--lab-bg)` syntax.
+ * The chosen option becomes the app's real design tokens in Phase 1b.
+ */
+
+.lab-root {
+  font-family: var(--lab-font);
+  background: var(--lab-bg);
+  color: var(--lab-fg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.lab-root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+.lab-root[data-theme='light'] {
+  color-scheme: light;
+}
+
+.lab-root .tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ───────────── A · Enfoque (minimal, dark first) ───────────── */
+.lab-root[data-option='a'] {
+  --lab-font: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+  --lab-font-display: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+  --lab-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+.lab-root[data-option='a'][data-theme='dark'] {
+  --lab-bg: #0b0b0d;
+  --lab-surface: #141417;
+  --lab-surface-2: #1c1c20;
+  --lab-border: #2a2a30;
+  --lab-fg: #ececef;
+  --lab-muted: #8e8e98;
+  --lab-primary: #b4b9ff;
+  --lab-primary-fg: #0b0b0d;
+  --lab-success: #6ee7a8;
+  --lab-danger: #ff8a8a;
+  --lab-editor-bg: #111114;
+  --lab-editor-fg: #d8d8de;
+  --lab-editor-gutter: #4a4a52;
+  --lab-syn-keyword: #b4b9ff;
+  --lab-syn-function: #f0c987;
+  --lab-syn-string: #9be3b8;
+  --lab-syn-number: #f5a3a3;
+}
+.lab-root[data-option='a'][data-theme='light'] {
+  --lab-bg: #fafafa;
+  --lab-surface: #ffffff;
+  --lab-surface-2: #f2f2f4;
+  --lab-border: #e4e4e8;
+  --lab-fg: #111114;
+  --lab-muted: #63636c;
+  --lab-primary: #4338ca;
+  --lab-primary-fg: #ffffff;
+  --lab-success: #15803d;
+  --lab-danger: #c42b2b;
+  --lab-editor-bg: #f4f4f6;
+  --lab-editor-fg: #1f1f24;
+  --lab-editor-gutter: #a1a1aa;
+  --lab-syn-keyword: #4338ca;
+  --lab-syn-function: #a15c07;
+  --lab-syn-string: #15803d;
+  --lab-syn-number: #b42318;
+}
+
+/* ───────────── B · Arcade (playful, light first) ───────────── */
+.lab-root[data-option='b'] {
+  --lab-font: 'Nunito', ui-rounded, system-ui, sans-serif;
+  --lab-font-display: 'Nunito', ui-rounded, system-ui, sans-serif;
+  --lab-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+.lab-root[data-option='b'][data-theme='light'] {
+  --lab-bg: #fff6ea;
+  --lab-surface: #ffffff;
+  --lab-surface-2: #f6efff;
+  --lab-border: #eadcff;
+  --lab-fg: #24124d;
+  --lab-muted: #6a5c8f;
+  --lab-primary: #7c3aed;
+  --lab-primary-dark: #5b21b6;
+  --lab-primary-fg: #ffffff;
+  --lab-orange: #f97316;
+  --lab-orange-dark: #c2570c;
+  --lab-yellow: #fcd34d;
+  --lab-yellow-dark: #d9a514;
+  --lab-success: #16a34a;
+  --lab-success-dark: #0f7a36;
+  --lab-success-soft: #dcfce7;
+  --lab-danger: #e11d48;
+  --lab-danger-soft: #ffe4ea;
+  --lab-sky: #0ea5e9;
+  --lab-pink: #ec4899;
+  --lab-editor-bg: #1e1442;
+  --lab-editor-fg: #efeaff;
+  --lab-editor-gutter: #6a5ea0;
+  --lab-syn-keyword: #c4a5ff;
+  --lab-syn-function: #ffd166;
+  --lab-syn-string: #7ee2a8;
+  --lab-syn-number: #ff9fb6;
+}
+.lab-root[data-option='b'][data-theme='dark'] {
+  --lab-bg: #170d33;
+  --lab-surface: #231748;
+  --lab-surface-2: #2e2059;
+  --lab-border: #3d2d72;
+  --lab-fg: #f5f1ff;
+  --lab-muted: #b6aadb;
+  --lab-primary: #9f6bff;
+  --lab-primary-dark: #6d3fd1;
+  --lab-primary-fg: #ffffff;
+  --lab-orange: #fb8c3c;
+  --lab-orange-dark: #c2610f;
+  --lab-yellow: #fcd34d;
+  --lab-yellow-dark: #c99a12;
+  --lab-success: #22c55e;
+  --lab-success-dark: #15803d;
+  --lab-success-soft: #12391f;
+  --lab-danger: #fb7185;
+  --lab-danger-soft: #4a1426;
+  --lab-sky: #38bdf8;
+  --lab-pink: #f472b6;
+  --lab-editor-bg: #0f0826;
+  --lab-editor-fg: #efeaff;
+  --lab-editor-gutter: #5a4e8f;
+  --lab-syn-keyword: #c4a5ff;
+  --lab-syn-function: #ffd166;
+  --lab-syn-string: #7ee2a8;
+  --lab-syn-number: #ff9fb6;
+}
+
+/* ───────────── C · Consola (terminal / IDE, dark first) ───────────── */
+.lab-root[data-option='c'] {
+  --lab-font: 'JetBrains Mono', ui-monospace, monospace;
+  --lab-font-display: 'JetBrains Mono', ui-monospace, monospace;
+  --lab-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  /* Keep "==>" and "!=" literal: ASCII bars and code must look exactly as typed. */
+  font-variant-ligatures: none;
+}
+.lab-root[data-option='c'][data-theme='dark'] {
+  --lab-bg: #0d1117;
+  --lab-surface: #161b22;
+  --lab-surface-2: #1f2630;
+  --lab-border: #30363d;
+  --lab-fg: #d1d7e0;
+  --lab-muted: #8b949e;
+  --lab-primary: #58a6ff;
+  --lab-primary-fg: #0d1117;
+  --lab-success: #3fb950;
+  --lab-danger: #f85149;
+  --lab-warn: #d29922;
+  --lab-purple: #bc8cff;
+  --lab-editor-bg: #0d1117;
+  --lab-editor-fg: #d1d7e0;
+  --lab-editor-gutter: #484f58;
+  --lab-syn-keyword: #ff7b72;
+  --lab-syn-function: #d2a8ff;
+  --lab-syn-string: #a5d6ff;
+  --lab-syn-number: #79c0ff;
+}
+.lab-root[data-option='c'][data-theme='light'] {
+  --lab-bg: #fdf6e3;
+  --lab-surface: #f5edd6;
+  --lab-surface-2: #eee6cc;
+  --lab-border: #ddd3b4;
+  --lab-fg: #29363d;
+  --lab-muted: #5f6f74;
+  --lab-primary: #1f6fb2;
+  --lab-primary-fg: #fdf6e3;
+  --lab-success: #5f7300;
+  --lab-danger: #c0302b;
+  --lab-warn: #946f00;
+  --lab-purple: #5b5fb8;
+  --lab-editor-bg: #fdf6e3;
+  --lab-editor-fg: #29363d;
+  --lab-editor-gutter: #a8a48f;
+  --lab-syn-keyword: #b52f2a;
+  --lab-syn-function: #5b5fb8;
+  --lab-syn-string: #1f7a74;
+  --lab-syn-number: #1f6fb2;
+}
+
+/* ───────────── D · Aula (clean educational, light first) ───────────── */
+.lab-root[data-option='d'] {
+  --lab-font: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --lab-font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --lab-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+.lab-root[data-option='d'][data-theme='light'] {
+  --lab-bg: #f5f6fa;
+  --lab-surface: #ffffff;
+  --lab-surface-2: #f0f2f8;
+  --lab-border: #e3e6ef;
+  --lab-fg: #1a1f3a;
+  --lab-muted: #5d6385;
+  --lab-primary: #2f62f0;
+  --lab-primary-fg: #ffffff;
+  --lab-primary-soft: #e8eeff;
+  --lab-success: #0f8a4f;
+  --lab-success-soft: #e3f6ec;
+  --lab-danger: #d0342c;
+  --lab-danger-soft: #fdecea;
+  --lab-orange: #d9670b;
+  --lab-orange-soft: #fff0e2;
+  --lab-purple: #7148d9;
+  --lab-purple-soft: #f1ebff;
+  --lab-teal: #0b8079;
+  --lab-teal-soft: #e0f5f3;
+  --lab-shadow: 0 1px 2px rgb(26 31 58 / 0.05), 0 4px 16px rgb(26 31 58 / 0.06);
+  --lab-editor-bg: #f8f9fc;
+  --lab-editor-fg: #1a1f3a;
+  --lab-editor-gutter: #a3a8c3;
+  --lab-syn-keyword: #2f62f0;
+  --lab-syn-function: #7148d9;
+  --lab-syn-string: #0f8a4f;
+  --lab-syn-number: #d9670b;
+}
+.lab-root[data-option='d'][data-theme='dark'] {
+  --lab-bg: #0f1222;
+  --lab-surface: #181c31;
+  --lab-surface-2: #20253e;
+  --lab-border: #2c3252;
+  --lab-fg: #eef0ff;
+  --lab-muted: #a0a6c8;
+  --lab-primary: #6f93ff;
+  --lab-primary-fg: #0f1222;
+  --lab-primary-soft: #1f2a55;
+  --lab-success: #4ad991;
+  --lab-success-soft: #143425;
+  --lab-danger: #ff7b72;
+  --lab-danger-soft: #3d1c1d;
+  --lab-orange: #ffa24c;
+  --lab-orange-soft: #3a2614;
+  --lab-purple: #b39bff;
+  --lab-purple-soft: #2a2250;
+  --lab-teal: #4fd1c5;
+  --lab-teal-soft: #14332f;
+  --lab-shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.25);
+  --lab-editor-bg: #12152a;
+  --lab-editor-fg: #e3e6ff;
+  --lab-editor-gutter: #4d547a;
+  --lab-syn-keyword: #8fb0ff;
+  --lab-syn-function: #c7b5ff;
+  --lab-syn-string: #6fe0a6;
+  --lab-syn-number: #ffb36b;
+}
+
+/* ───────────── Motion ───────────── */
+@keyframes lab-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}
+@keyframes lab-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes lab-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.lab-shake {
+  animation: lab-shake 0.4s ease-in-out;
+}
+.lab-pop {
+  animation: lab-pop 0.35s ease-out;
+}
+.lab-blink {
+  animation: lab-blink 1s steps(1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-shake,
+  .lab-pop,
+  .lab-blink {
+    animation: none;
+  }
+}
