@@ -18,4 +18,13 @@ export const routes: RouteObject[] = [
       { path: '*', element: <NotFoundPage /> },
     ],
   },
+  {
+    // Phase 1 design lab: full-screen, outside the app shell, loaded on demand.
+    // Temporary: removed once a design direction is chosen.
+    path: 'design-lab',
+    lazy: async () => {
+      const { DesignLabPage } = await import('@/features/design-lab/DesignLabPage');
+      return { Component: DesignLabPage };
+    },
+  },
 ];
